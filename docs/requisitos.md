@@ -10,9 +10,9 @@ Para poder analizar un archivo FASTA, tenemos los siguientes requisitos:
 1) El programa debe de leer un archivo FASTA de una carpeta dada
 2) El programa debe de identificar cada etiqueta con su secuencia correspondiente
 3) El programa debe de dar un análisis de cada secuencia, incluyendo:
-    a) La longitud de la secuencia
-    b) El porcentaje de cada base (A, T, C, G, U)
-    c) Validar la secuencia (asegurar que no contenga caracteres diferentes a A, T, C, G, U)
+    a) Validar la secuencia (asegurar que no contenga caracteres diferentes a A, T, C, G, U)
+    b) La longitud de la secuencia
+    c) El porcentaje de cada base (A, T, C, G, U)
 4) El programa no debe fallar si el archivo contiene secuencias vacias o caracteres en minúsculas
 5) El programa debe de mostrar un mensaje de error si el archivo no cumple con el formato FASTA
 6) El programa debe eliminar saltos de línea entre la secuencia
